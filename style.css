@@ -1,0 +1,241 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a {
+    text-decoration: none;
+    color: white;
+}
+body {
+    font-family: Roboto;
+    background-color: black;
+}
+.wrapper {
+    width: 1440px;
+    margin: 0 auto;
+    background-color: #1c1c1c;
+    color: white;
+}
+.container {
+    width: 1140px;
+}
+header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+header ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+button {
+    width: 165px;
+    height: 49px;
+    border-radius: 5px;
+    background-color: #F6762C;
+    color: white;
+    border: none;
+}
+.banner {
+    width: 1440px;
+    height: 720px;
+    position: relative;
+}
+.banner img {
+    width: 1440px;
+    height: 720px;
+}
+.text {
+    position: absolute;
+    top: 160px;
+    left: 160px;
+}
+.text h1 {
+    font-size: 57px;
+    font-weight: 500;
+}
+.text p {
+    font-size: 18px;
+    font-weight: 400;
+}
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 100px;
+}
+.card {
+    width: 262px;
+    height: 323px;
+    background-color: #312F30;
+    border-radius: 10px;
+    text-align: center;
+}
+.card img {
+    width: 262px;
+    height: 175px;
+}
+.card h4 {
+    font-size: 20px;
+    font-weight: 500;
+    margin-top: 15px;
+}
+.card p {
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 15px;
+}
+.king {
+    width: 1440px;
+    background-color: #312F30;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 100px;
+    gap: 100px;
+}
+.king img {
+    width: 500px;
+    height: 450px;
+}
+.king-text h3 {
+    font-size: 44px;
+    font-weight: 500;
+}
+.king-text p {
+    font-size: 16px;
+    font-weight: 400;
+}
+.king-text span {
+    font-size: 20px;
+    font-weight: 500;
+    color: #F6762C;
+}
+
+.king-text {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.layout {
+    width: 1140px;
+    height: 630px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 100px;
+    margin-left: 150px;
+}
+.box {
+    border: none;
+    position: relative;
+}
+.box img {
+    width: 555px;
+    height: 300px;
+}
+.king-text1 {
+    position: absolute;
+    top: 125px;
+    left: 291px;
+}
+.king-text1 h3 {
+    font-size: 30px;
+    font-weight: 500;
+}
+.king-text1 p {
+    font-size: 16px;
+    font-weight: 400;
+}
+.king-text1 span {
+    font-size: 16px;
+    font-weight: 500;
+    color: #F6762C;
+}
+.king-text2 {
+    position: absolute;
+    top: 125px;
+    left: 20px;
+}
+.king-text2 h3 {
+    font-size: 30px;
+    font-weight: 500;
+}
+.king-text2 p {
+    font-size: 16px;
+    font-weight: 400;
+}
+.king-text2 span {
+    font-size: 16px;
+    font-weight: 500;
+    color: #F6762C;
+}
+.king-text3 {
+    position: absolute;
+    top: 125px;
+    left: 291px;
+}
+.king-text3 h3 {
+    font-size: 30px;
+    font-weight: 500;
+}
+.king-text3 p {
+    font-size: 16px;
+    font-weight: 400;
+}
+.king-text3 span {
+    font-size: 16px;
+    font-weight: 500;
+    color: #F6762C;
+}
+.king-text4 {
+    position: absolute;
+    top: 125px;
+    left: 20px;
+}
+.king-text4 h3 {
+    font-size: 30px;
+    font-weight: 500;
+}
+.king-text4 p {
+    font-size: 16px;
+    font-weight: 400;
+}
+.king-text4 span {
+    font-size: 16px;
+    font-weight: 500;
+    color: #F6762C;
+}
+.down {
+    height: 170px;
+    background-color: #312F30;
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+footer {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 381px;
+}
+footer p {
+    font-size: 16px;
+    font-weight: 500;
+}
+footer ul li {
+    font-size: 12px;
+    font-weight: 500;
+    color: #CCC;
+    list-style: none;
+    margin-top: 10px;
+}
+
+
